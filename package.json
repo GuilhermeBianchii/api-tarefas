@@ -1,21 +1,24 @@
 {
   "name": "api-tarefas",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "API para gerenciamento de tarefas",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "nodemon server.js",
+    "test": "mocha"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/GuilhermeBianchii/api-tarefas.git"
+  "dependencies": {
+    "dotenv": "^10.0.0",
+    "express": "^4.17.1",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
   },
-  "keywords": [],
+  "devDependencies": {
+    "chai": "^4.3.4",
+    "mocha": "^9.0.0",
+    "nodemon": "^2.0.12",
+    "supertest": "^6.0.1"
+  },
   "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/GuilhermeBianchii/api-tarefas/issues"
-  },
-  "homepage": "https://github.com/GuilhermeBianchii/api-tarefas#readme"
+  "license": "ISC"
 }
